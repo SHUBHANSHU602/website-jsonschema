@@ -94,7 +94,7 @@ and that it also allows multiline strings.
 // props { "isSchema": true }
 {
   "type": "string",
-  "pattern": "^\\{\\{(.|[\\r\\n])*\\}\\}$",
+  "pattern": "^\\{\\{(.|[\\r\\n])*\\}\\}$"
 }
 ```
 ```json

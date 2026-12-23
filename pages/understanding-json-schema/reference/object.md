@@ -600,7 +600,7 @@ Missing the required "email" property makes the JSON document invalid:
 // props { "indent": true, "valid": false }
 {
   "name": "William Shakespeare",
-  "address": "Henley Street, Stratford-upon-Avon, Warwickshire, England",
+  "address": "Henley Street, Stratford-upon-Avon, Warwickshire, England"
 }
 ```
 In JSON a property with value `null` is not equivalent to the property not being present. This fails because ``null`` is not of type "string", it's of type "null"
